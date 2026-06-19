@@ -1,0 +1,19 @@
+{
+  "name": "kuzana-brain",
+  "version": "1.0.0",
+  "description": "Institutional knowledge system for Kuzana",
+  "main": "api/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node api/index.js",
+    "ingest": "node ingestion/embed.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@supabase/supabase-js": "^2.43.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "openai": "^4.52.0"
+  }
+}
